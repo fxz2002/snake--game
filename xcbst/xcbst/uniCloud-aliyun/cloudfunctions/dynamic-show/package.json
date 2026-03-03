@@ -1,0 +1,15 @@
+{
+  "name": "dynamic-show",
+  "version": "1.0.0",
+  "description": "风采展示云函数",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "uniCloud",
+    "show"
+  ],
+  "author": "",
+  "license": "ISC"
+}

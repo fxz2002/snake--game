@@ -1,0 +1,85 @@
+# 项目图片使用清单
+
+## 一、用户头像相关图片
+
+user_avatar.png - 动态发布者头像
+comment_avatar.png - 评论用户头像
+help_user_avatar.png - 互助发布者头像
+default_avatar.png - 未登录状态默认头像
+logged_in_avatar.png - 已登录用户头像
+
+## 二、功能模块图标
+
+agriculture_icon.png - 智慧农业分类图标
+market_icon.png - 家乡好物分类图标
+dynamic_icon.png - 乡村动态分类图标
+service_icon.png - 便民服务分类图标
+job_icon.png - 就业信息图标
+guide_icon.png - 办事指南图标
+help_icon.png - 邻里互助图标
+camera_icon.png - 拍照上传图标
+products_icon.png - 农产品展示图标
+village_icon.png - 一村一品图标
+preorder_icon.png - 预售团购图标
+notice_icon.png - 村务公开图标
+activity_icon.png - 活动召集图标
+show_icon.png - 风采展示图标
+home_module_icons.png - 首页四大模块图标
+publish_type_icons.png - 发布类型选择图标
+
+## 三、背景图片
+
+login_bg.png - 未登录状态个人中心背景
+profile_bg.png - 已登录状态个人中心背景
+
+## 四、内容展示图片
+
+show_content_image.png - 风采展示内容图片
+banner_images.png - 首页轮播图
+news_images.png - 乡村资讯图片
+recommend_products.png - 推荐产品图片
+dynamic_content_image.png - 乡村动态内容图片
+product_list_image.png - 农产品列表图片
+village_main_image.png - 村庄主图片
+cultural_image.png - 村庄文化图片
+preorder_image.png - 预售活动图片
+activity_image.png - 活动召集图片
+
+## 五、上传/预览图片
+
+uploaded_product_image.png - 产品上传预览图
+share_preview_image.png - 风采分享预览图
+activity_preview_image.png - 活动创建预览图
+
+## 六、天气/预警图标
+
+weather_forecast_icon.png - 天气预报图标
+
+## 七、分类子图标
+
+agriculture_subcategory_icons.png - 农产品子分类图标集
+guide_category_icons.png - 办事指南分类图标
+quick_service_icons.png - 快捷服务图标集
+
+## 八、默认图片
+
+default_content_image.png - 内容图片加载失败默认图
+default_user_avatar.png - 用户头像加载失败默认图
+
+## 九、系统/组件图片
+
+guide_arrow.png - 权限设置引导图片
+play_icon.png - 视频播放按钮图标
+
+## 图片存储路径
+
+- 图标类：static/icons/
+- 背景类：static/backgrounds/
+- 内容类：static/content/
+- 上传类：static/upload/
+- 天气类：static/weather/
+- 分类类：static/category/
+- 默认类：static/defaults/
+- 系统类：static/system/
+- 用户头像：static/userImg/
+- 导航栏：static/tabbar/

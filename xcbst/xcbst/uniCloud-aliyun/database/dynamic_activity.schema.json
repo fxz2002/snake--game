@@ -1,0 +1,84 @@
+{
+  "bsonType": "object",
+  "required": ["title", "description", "date", "location", "authorId", "authorName", "createTime"],
+  "permission": {
+    "read": true,
+    "create": "auth.uid != null",
+    "update": "doc.authorId == auth.uid",
+    "delete": "doc.authorId == auth.uid"
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "title": {
+      "bsonType": "string",
+      "description": "活动标题",
+      "label": "活动标题",
+      "maxLength": 100
+    },
+    "description": {
+      "bsonType": "string",
+      "description": "活动描述",
+      "label": "活动描述",
+      "maxLength": 1000
+    },
+    "date": {
+      "bsonType": "string",
+      "description": "活动日期时间",
+      "label": "活动日期时间"
+    },
+    "location": {
+      "bsonType": "string",
+      "description": "活动地点",
+      "label": "活动地点",
+      "maxLength": 200
+    },
+    "image": {
+      "bsonType": "string",
+      "description": "活动图片URL",
+      "label": "活动图片"
+    },
+    "participants": {
+      "bsonType": "array",
+      "description": "参与者ID列表",
+      "label": "参与者",
+      "items": {
+        "bsonType": "string"
+      }
+    },
+    "participantCount": {
+      "bsonType": "number",
+      "description": "参与人数",
+      "label": "参与人数",
+      "default": 0
+    },
+    "authorId": {
+      "bsonType": "string",
+      "description": "发布者ID",
+      "label": "发布者ID"
+    },
+    "authorName": {
+      "bsonType": "string",
+      "description": "发布者名称",
+      "label": "发布者名称"
+    },
+    "authorAvatar": {
+      "bsonType": "string",
+      "description": "发布者头像",
+      "label": "发布者头像"
+    },
+    "createTime": {
+      "bsonType": "date",
+      "description": "创建时间",
+      "label": "创建时间"
+    },
+    "status": {
+      "bsonType": "string",
+      "description": "活动状态",
+      "label": "活动状态",
+      "enum": ["即将开始", "进行中", "已完成"],
+      "default": "进行中"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "_id": "show_001",
+    "content": "村里的桃花开了，漫山遍野，真美！",
+    "image": "",
+    "video": "",
+    "likes": 50,
+    "likeUsers": [],
+    "comments": [],
+    "authorId": "user_001",
+    "authorName": "张三",
+    "authorAvatar": "",
+    "createTime": "2026-03-01T08:00:00Z"
+  },
+  {
+    "_id": "show_002",
+    "content": "今天在河边钓到了一条大鱼，晚上可以美餐一顿了！",
+    "image": "",
+    "video": "",
+    "likes": 35,
+    "likeUsers": [],
+    "comments": [],
+    "authorId": "user_002",
+    "authorName": "李四",
+    "authorAvatar": "",
+    "createTime": "2026-03-02T14:00:00Z"
+  },
+  {
+    "_id": "show_003",
+    "content": "家里的果园丰收了，苹果又大又红，欢迎大家来品尝！",
+    "image": "",
+    "video": "",
+    "likes": 42,
+    "likeUsers": [],
+    "comments": [],
+    "authorId": "user_003",
+    "authorName": "王五",
+    "authorAvatar": "",
+    "createTime": "2026-03-03T10:00:00Z"
+  },
+  {
+    "_id": "show_004",
+    "content": "村里的文化广场建好了，晚上有很多人在这里跳舞，热闹极了！",
+    "image": "",
+    "video": "",
+    "likes": 60,
+    "likeUsers": [],
+    "comments": [],
+    "authorId": "user_004",
+    "authorName": "赵六",
+    "authorAvatar": "",
+    "createTime": "2026-03-04T19:00:00Z"
+  },
+  {
+    "_id": "show_005",
+    "content": "今天做了手工竹编篮，这是我们村的传统工艺，希望能传承下去。",
+    "image": "",
+    "video": "",
+    "likes": 45,
+    "likeUsers": [],
+    "comments": [],
+    "authorId": "user_005",
+    "authorName": "孙七",
+    "authorAvatar": "",
+    "createTime": "2026-03-05T16:00:00Z"
+  }
+]

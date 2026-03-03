@@ -1,0 +1,15 @@
+{
+  "name": "market-product",
+  "version": "1.0.0",
+  "description": "农产品/手工艺品云函数",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "uniCloud",
+    "product"
+  ],
+  "author": "",
+  "license": "ISC"
+}

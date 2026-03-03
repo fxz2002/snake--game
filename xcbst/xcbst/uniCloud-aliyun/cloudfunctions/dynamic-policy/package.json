@@ -1,0 +1,15 @@
+{
+  "name": "dynamic-policy",
+  "version": "1.0.0",
+  "description": "村务公开云函数",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "uniCloud",
+    "policy"
+  ],
+  "author": "",
+  "license": "ISC"
+}

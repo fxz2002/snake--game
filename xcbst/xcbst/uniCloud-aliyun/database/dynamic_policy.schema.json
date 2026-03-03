@@ -1,0 +1,53 @@
+{
+  "bsonType": "object",
+  "required": ["title", "content", "type", "typeText", "author", "createTime", "publishTime"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": true,
+    "delete": true
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "title": {
+      "bsonType": "string",
+      "description": "政策标题",
+      "label": "政策标题",
+      "maxLength": 200
+    },
+    "content": {
+      "bsonType": "string",
+      "description": "政策内容",
+      "label": "政策内容"
+    },
+    "type": {
+      "bsonType": "string",
+      "description": "政策类型",
+      "label": "政策类型",
+      "enum": ["notice", "policy", "finance"]
+    },
+    "typeText": {
+      "bsonType": "string",
+      "description": "政策类型文本",
+      "label": "政策类型文本"
+    },
+    "author": {
+      "bsonType": "string",
+      "description": "发布单位",
+      "label": "发布单位",
+      "maxLength": 100
+    },
+    "createTime": {
+      "bsonType": "date",
+      "description": "创建时间",
+      "label": "创建时间"
+    },
+    "publishTime": {
+      "bsonType": "date",
+      "description": "发布时间",
+      "label": "发布时间"
+    }
+  }
+}

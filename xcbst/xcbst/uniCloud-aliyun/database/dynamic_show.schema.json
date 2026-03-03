@@ -1,0 +1,93 @@
+{
+  "bsonType": "object",
+  "required": ["content", "authorId", "authorName", "createTime"],
+  "permission": {
+    "read": true,
+    "create": "auth.uid != null",
+    "update": "doc.authorId == auth.uid",
+    "delete": "doc.authorId == auth.uid"
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "content": {
+      "bsonType": "string",
+      "description": "分享内容",
+      "label": "分享内容",
+      "maxLength": 2000
+    },
+    "image": {
+      "bsonType": "string",
+      "description": "分享图片URL",
+      "label": "分享图片"
+    },
+    "video": {
+      "bsonType": "string",
+      "description": "分享视频URL",
+      "label": "分享视频"
+    },
+    "likes": {
+      "bsonType": "number",
+      "description": "点赞数",
+      "label": "点赞数",
+      "default": 0
+    },
+    "likeUsers": {
+      "bsonType": "array",
+      "description": "点赞用户ID列表",
+      "label": "点赞用户",
+      "items": {
+        "bsonType": "string"
+      }
+    },
+    "comments": {
+      "bsonType": "array",
+      "description": "评论列表",
+      "label": "评论",
+      "items": {
+        "bsonType": "object",
+        "properties": {
+          "commentId": {
+            "bsonType": "string"
+          },
+          "userId": {
+            "bsonType": "string"
+          },
+          "userName": {
+            "bsonType": "string"
+          },
+          "userAvatar": {
+            "bsonType": "string"
+          },
+          "content": {
+            "bsonType": "string"
+          },
+          "createTime": {
+            "bsonType": "date"
+          }
+        }
+      }
+    },
+    "authorId": {
+      "bsonType": "string",
+      "description": "发布者ID",
+      "label": "发布者ID"
+    },
+    "authorName": {
+      "bsonType": "string",
+      "description": "发布者名称",
+      "label": "发布者名称"
+    },
+    "authorAvatar": {
+      "bsonType": "string",
+      "description": "发布者头像",
+      "label": "发布者头像"
+    },
+    "createTime": {
+      "bsonType": "date",
+      "description": "创建时间",
+      "label": "创建时间"
+    }
+  }
+}

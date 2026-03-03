@@ -1,0 +1,46 @@
+{
+  "bsonType": "object",
+  "required": ["qrcodeId", "status", "timestamp", "expire"],
+  "permission": {
+    "read": "auth != null",
+    "create": "auth != null",
+    "update": "auth != null",
+    "delete": "auth != null"
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成",
+      "bsonType": "objectId"
+    },
+    "qrcodeId": {
+      "description": "二维码ID",
+      "bsonType": "string",
+      "trim": true,
+      "unique": true
+    },
+    "status": {
+      "description": "二维码状态：pending, scanned, confirmed, expired",
+      "bsonType": "string",
+      "trim": true,
+      "enum": ["pending", "scanned", "confirmed", "expired"]
+    },
+    "userId": {
+      "description": "用户ID",
+      "bsonType": "string",
+      "trim": true
+    },
+    "token": {
+      "description": "登录token",
+      "bsonType": "string",
+      "trim": true
+    },
+    "timestamp": {
+      "description": "创建时间",
+      "bsonType": "timestamp"
+    },
+    "expire": {
+      "description": "过期时间",
+      "bsonType": "timestamp"
+    }
+  }
+}
